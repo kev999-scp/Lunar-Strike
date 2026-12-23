@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "LunarStrike"
-include(":app")w
+include(":app")

@@ -79,4 +79,4 @@ class Detector {
         return blobs.sortedBy { Math.hypot((it.cx - crossCenterX).toDouble(),
                                            (it.cy - crossCenterY).toDouble()) }
     }
-}2
+}

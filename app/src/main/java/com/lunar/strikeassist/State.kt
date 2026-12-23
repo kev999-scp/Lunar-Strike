@@ -19,4 +19,4 @@ object State {
     @Volatile var aimSensitivity: Float = 1.0f
     @Volatile var aimYOffsetPx: Float = 24f
     @Volatile var aimMaxRadiusFrac: Float = 0.35f
-}a
+}
